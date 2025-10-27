@@ -1,2 +1,5 @@
-# governance-token-3
-Governance ERC20 token for voting systems
+# Governance Token
+
+A simple ERC20 governance token for DAO voting.
+
+**Keywords:** crypto blockchain web3 solidity dao token
